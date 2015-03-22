@@ -1,4 +1,4 @@
-Project steps:
+#Project steps:
 
 |#|Description|
 |---|---------|
@@ -11,11 +11,12 @@ Project steps:
 |7| Getting notes from client and improve the product accourding to the notes|
  
 
-List Properties:
+## List Properties:
 * Having all the information in a single database. The employees will add their constains to the database. The manager will be able to access these constrains and creat the shift scheduale. 
 * The product will be simple to use.
 
-### Development scheme: ![Development scheme](http://s27.postimg.org/e3q6zxf4j/Development_Scheme.jpg)
+### Development scheme: 
+![Development scheme](http://s27.postimg.org/e3q6zxf4j/Development_Scheme.jpg)
 
 
 |In|Out|
@@ -26,9 +27,9 @@ List Properties:
 |---|
 |How to implement the users interface|
 
-schedule planning:
+#schedule planning:
 * Research and planning - one week. [done]
-* Desgine - two weeks.
+* Desgin - two weeks.
 * Prototyping - two weeks.
 * Development - three weeks.
 * Staging - two days.
@@ -36,10 +37,15 @@ schedule planning:
 * Maintenance and monitoring
 
 
-Risks:
+#Risks:
 * Lack of cooperation on the client side. 
 * A failure to understand the system interface.
 * Lack of standing in our team expectation.
+
+#How we'll prevent the risks:
+* Making the product easy to use and useful so the manger and the employees will find it as the best tool to make the schedule.
+* Simple interface as possible.
+* Decide what are the deadline to every task on the project.
 
 
 
