@@ -1,6 +1,6 @@
 Project steps:
 |#|Description|
-|..|...................|
+|--|------------------------------------------------------------------------------------------------|
 |1| Building an UML sketch.|
 
 |2| Groupthink about the code structure.|
