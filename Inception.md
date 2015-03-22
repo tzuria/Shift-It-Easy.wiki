@@ -15,7 +15,7 @@ List Properties:
 * Having all the information in a single database. The employees will add their constains to the database. The manager will be able to access these constrains and creat the shift scheduale. 
 * The product will be 
 
-|in| out|
+|In|Out|
 |--|----|
 |Employee's constrains & system constrains| comfortble way of planning shifts schedual consider all the constrains|
 
