@@ -7,7 +7,7 @@ Name of the team members:
 |Tzuria Levin Rinenberg | tzuria@gmail.com | tzuria |
 |Netanel BenDayan | netanelbenda7@gmail.com | netanelbn |
 
-Client: Elisheva Levin, the head nurse of woman department in Hadasa Har Hazofim hospitol.
+Client: Elisheva Levin, the head nurse of woman department in "Hadassa Har Hazofim" hospital.
 
 Team values: 
 
@@ -19,4 +19,15 @@ Team values:
 
  * Making the product as simple to use as possible.
 
- * Making the product useful so the employees will find it better than any other way to send constrains.  
+ * Making the product useful so the employees will find it better than any other way to send constrains.
+
+Communication ways:
+
+ * Gitter
+
+ * Cellphones
+
+ * Meetings
+
+ * Skype
+
