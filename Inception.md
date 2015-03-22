@@ -10,3 +10,9 @@ Project steps:
 |6| Creating prototype and present it to the client|
 |7| Getting notes from client and improve the product accourding to the notes|
  
+
+
+List Properties:
+
+- Having all the information in a single database. The employees will add their constains to the database. The manager will be able to access these constrains and creat the shift scheduale. 
+- 
