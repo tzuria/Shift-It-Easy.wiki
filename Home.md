@@ -11,6 +11,6 @@ Information:
 
  [presentation.](https://www.dropbox.com/s/wyodb59zy32xyaj/%D7%A8%D7%A2%D7%99%D7%95%D7%9F%20%D7%9C%D7%A4%D7%A8%D7%95%D7%99%D7%99%D7%A7%D7%98%20%D7%91%D7%A7%D7%95%D7%A8%D7%A1%20%D7%94%D7%A0%D7%93%D7%A1%D7%AA%20%D7%AA%D7%95%D7%9B%D7%A0%D7%94.pptx?dl=0) [Document.] (https://www.dropbox.com/s/uknv4azxjxjje8c/Shift%20it%20easy.docx?dl=0) 
 
- 
+ This project is part of JCE's software engineering course assignments. [course site.](https://github.com/jce-il/se-class/wiki)
 
 
