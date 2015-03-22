@@ -36,6 +36,13 @@ schedule planning:
 * Maintaince and monitoring - from the release date till our death!!!! SHIFT IT EASY FOREVER!!!!!!!!!
 
 
+Risks:
+* Lack of cooperation on the client side.
+* A failure to understand the work-order system.
+* Lack of standing in our team expectation.
+
+
+
 
 
  
