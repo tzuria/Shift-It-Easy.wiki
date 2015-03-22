@@ -37,9 +37,11 @@ schedule planning:
 
 
 Risks:
-* Lack of cooperation on the client side.
-* A failure to understand the work-order system.
+* Lack of cooperation on the client side. 
+* A failure to understand the system interface.
 * Lack of standing in our team expectation.
+
+
 
 
 
