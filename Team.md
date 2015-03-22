@@ -9,7 +9,9 @@ Name of the team members:
 
 Client: Elisheva Levin, the head nurse of woman department in Hadasa Har Hazofim hospitol.
 
-Team values: * Cooperation between the team members.
+Team values: 
+
+             * Cooperation between the team members.
 
              * Every opinion important.
 
@@ -17,4 +19,4 @@ Team values: * Cooperation between the team members.
 
              * Making the product as simple to use as possible.
 
-             * Making the product useful so the employees will find it better than any other way to send                                               constrains.  
+             * Making the product useful so the employees will find it better than any other way to send constrains.  
