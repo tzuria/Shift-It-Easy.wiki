@@ -15,6 +15,8 @@ List Properties:
 * Having all the information in a single database. The employees will add their constains to the database. The manager will be able to access these constrains and creat the shift scheduale. 
 * The product will be 
 
+(http://s27.postimg.org/e3q6zxf4j/Development_Scheme.jpg)
+
 |In|Out|
 |--------------------------------|-----------------------------------------------------------------------|
 |Employee's and system constrains| comfortble way of planning shifts schedual consider all the constrains|
@@ -22,6 +24,8 @@ List Properties:
 |Underesolved|
 |---|
 |How to implement the users interface|
+
+
 
 
  
