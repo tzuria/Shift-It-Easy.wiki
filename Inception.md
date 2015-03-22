@@ -13,7 +13,7 @@ Project steps:
 
 List Properties:
 * Having all the information in a single database. The employees will add their constains to the database. The manager will be able to access these constrains and creat the shift scheduale. 
-* The product will be 
+* The product will be simple to use.
 
 ### Development scheme: ![Development scheme](http://s27.postimg.org/e3q6zxf4j/Development_Scheme.jpg)
 
@@ -25,6 +25,15 @@ List Properties:
 |Underesolved|
 |---|
 |How to implement the users interface|
+
+schedule planning:
+* Research and planning - one week. [done]
+* Disghn - two weeks.
+* Prototyping - two weeks.
+* Development - three weeks.
+* Staging - two days.
+* Release - one week.
+* Maintaince and monitoring - from the release date till our death!!!! SHIFT IT EASY FOREVER!!!!!!!!!
 
 
 
