@@ -1,6 +1,6 @@
 Name of the team members:
 
-|name| email| github username|
+|Name| Email| Github username|
 |---|------|--------------|-------|
 |Zoya Shaulove | shaulove.zoya@gmail.com | zoya-sh|
 |Dudi Ventura | dudiventura@gmail.com | dudiventura |
