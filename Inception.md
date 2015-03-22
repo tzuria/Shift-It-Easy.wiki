@@ -15,7 +15,7 @@ List Properties:
 * Having all the information in a single database. The employees will add their constains to the database. The manager will be able to access these constrains and creat the shift scheduale. 
 * The product will be 
 
-### Weekly Typing Contest: [![Weekly Typing Contest](http://s27.postimg.org/e3q6zxf4j/Development_Scheme.jpg)]
+### Development scheme: ![Development scheme](http://s27.postimg.org/e3q6zxf4j/Development_Scheme.jpg)
 
 
 |In|Out|
