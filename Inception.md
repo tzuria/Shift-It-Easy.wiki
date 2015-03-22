@@ -17,7 +17,7 @@ List Properties:
 
 |In|Out|
 |--|-------------------------------------|
-|Employee's constrains & system constrains| comfortble way of planning shifts schedual consider all the constrains|
+|Employee's and system constrains| comfortble way of planning shifts schedual consider all the constrains|
 
 |Underesolved|
 |---|
