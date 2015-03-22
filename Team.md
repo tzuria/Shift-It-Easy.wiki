@@ -13,11 +13,11 @@ Team values:
 
  * Cooperation between the team members.
 
- * Every opinion important.
+ * Every opinion is considered.
 
  * Standing in schedule.
 
- * Making the product as simple to use as possible.
+ * Making the product as simple to use as possible so the manger and the employees will figure how to use it quick.
 
  * Making the product useful so the employees will find it better than any other way to send constrains.
 
