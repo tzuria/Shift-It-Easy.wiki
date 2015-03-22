@@ -28,12 +28,12 @@ List Properties:
 
 schedule planning:
 * Research and planning - one week. [done]
-* Disghn - two weeks.
+* Desgine - two weeks.
 * Prototyping - two weeks.
 * Development - three weeks.
 * Staging - two days.
 * Release - one week.
-* Maintaince and monitoring - from the release date till our death!!!! SHIFT IT EASY FOREVER!!!!!!!!!
+* Maintenance and monitoring
 
 
 Risks:
