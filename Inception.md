@@ -1,10 +1,11 @@
 Project steps:
+|#|Description|
 |....|.....|
-|1| building an UML sketch.
-|2| Groupthink about the code structure.
-|3| Consult the user interface while thinking about how to build it in the most convenient manner.
-|4| Decide which team member doing each part.
-|5| Synchronization meetings.
-|6| creating prototype and present it to the client.
-|7| Getting notes from client and improve the product accourding to the notes. 
+|1| Building an UML sketch.|
+|2| Groupthink about the code structure.|
+|3| Consult the user interface while thinking about how to build it in the most convenient manner.|
+|4| Decide which team member doing each part.|
+|5| Synchronization meetings.|
+|6| Creating prototype and present it to the client.|
+|7| Getting notes from client and improve the product accourding to the notes. |
  
