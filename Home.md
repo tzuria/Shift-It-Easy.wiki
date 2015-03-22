@@ -1,4 +1,5 @@
 Welcome to the Shift-It-Easy wiki!
+[![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/jce-il/se-class/General)
 - vision: Our vision is to optimize the whole shift management process. 
 On the employees side, allowing them to add new constrains any time, and any place. 
 In addition, to let them submit their preferences easily.
