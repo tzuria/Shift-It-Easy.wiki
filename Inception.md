@@ -13,6 +13,5 @@ Project steps:
 
 
 List Properties:
-
-- Having all the information in a single database. The employees will add their constains to the database. The manager will be able to access these constrains and creat the shift scheduale. 
-- 
+* Having all the information in a single database. The employees will add their constains to the database. The manager will be able to access these constrains and creat the shift scheduale. 
+ 
