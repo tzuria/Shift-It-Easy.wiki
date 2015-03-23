@@ -1,8 +1,10 @@
 Welcome to the Shift-It-Easy wiki!
 
-![Shift it easy](http://s13.postimg.org/9x36ucz2f/shift_it_easy2b.jpg)
+##Distibution:
 
-[![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/jce-il/se-class/General)
+[Click here](http://www.shift-it-easy-2015.appspot.com)
+
+![Shift it easy](http://s13.postimg.org/9x36ucz2f/shift_it_easy2b.jpg)
 
 ##vision:
 Our vision is to optimize the whole shift management process. 
@@ -12,6 +14,9 @@ In addition, to let them submit their preferences easily.
 
 On the manager side, allowing him to make schedule effectively, by drag and drop the eployees names to the desirable place on the schedule table. 
 By using "Shift It Easy", this tasks will sighnificantly be less complicated, and faster.
+
+##Chat:
+[![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/jce-il/se-class/General)
 
 ##More information:
 
