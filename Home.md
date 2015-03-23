@@ -4,7 +4,7 @@ Welcome to the Shift-It-Easy wiki!
 
 [Click here](http://www.shift-it-easy-2015.appspot.com)
 
-![Shift it easy](http://s13.postimg.org/9x36ucz2f/shift_it_easy2b.jpg)
+![](http://s13.postimg.org/9x36ucz2f/shift_it_easy2b.jpg)
 
 ##vision:
 Our vision is to optimize the whole shift management process. 
