@@ -16,7 +16,7 @@ On the manager side, allowing him to make schedule effectively, by drag and drop
 By using "Shift It Easy", this tasks will sighnificantly be less complicated, and faster.
 
 ##Chat:
-[![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/jce-il/se-class/General)
+[![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/tzuria/Shift-It-Easy)
 
 ##More information:
 
