@@ -24,4 +24,13 @@ By using "Shift It Easy", this tasks will sighnificantly be less complicated, an
 
 The project is part of JCE's software engineering course assignments. [course site.](https://github.com/jce-il/se-class/wiki)
 
+##Pages links:
+
+[Development](https://github.com/tzuria/Shift-It-Easy/wiki/Development)
+
+[Inception](https://github.com/tzuria/Shift-It-Easy/wiki/Inception)
+
+[Team](https://github.com/tzuria/Shift-It-Easy/wiki/Team)
+
+[User Manual](https://github.com/tzuria/Shift-It-Easy/wiki/User-Manual)
 
