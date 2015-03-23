@@ -1,5 +1,7 @@
 Welcome to the Shift-It-Easy wiki!
 
+![Shift it easy](http://s13.postimg.org/9x36ucz2f/shift_it_easy2b.jpg)
+
 [![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/jce-il/se-class/General)
 
 ##vision:
