@@ -2,10 +2,10 @@ Name of the team members:
 
 |Name| Email| Github username|
 |---|------|--------------|-------|
-|Zoya Shaulove | shaulove.zoya@gmail.com | zoya-sh|
-|Dudi Ventura | dudiventura@gmail.com | dudiventura |
-|Tzuria Levin Rinenberg | tzuria@gmail.com | tzuria |
-|Netanel BenDayan | netanelbenda7@gmail.com | netanelbn |
+|Zoya Shaulove | shaulove.zoya@gmail.com | [zoya-sh](https://github.com/zoya-sh)|
+|Dudi Ventura | dudiventura@gmail.com | [dudiventura](https://github.com/dudiventura) |
+|Tzuria Levin Rinenberg | tzuria@gmail.com | [tzuria](https://github.com/tzuria) |
+|Netanel BenDayan | netanelbenda7@gmail.com | [netanelbn](https://github.com/netanelbn) |
 
 Client: Elisheva Levin, the head nurse of woman department in "Hadassa Har Hazofim" hospital.
 
