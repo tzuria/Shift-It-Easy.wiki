@@ -6,7 +6,7 @@ Welcome to the Shift-It-Easy wiki!
 
 ![](http://s13.postimg.org/9x36ucz2f/shift_it_easy2b.jpg)
 
-##vision:
+##Vision:
 Our vision is to optimize the whole shift management process. 
 
 On the employees side, allowing them to add new constrains any time, and any place. 
