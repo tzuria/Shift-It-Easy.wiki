@@ -28,7 +28,7 @@ The employees will add their constrains to the database. The manager will be abl
 |---|
 |How to implement the users interface|
 
-#schedule planning:
+#Schedule planning:
 * Research and planning - one week. [done]
 * Design - two weeks.
 * Prototyping - two weeks.
