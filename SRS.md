@@ -23,8 +23,9 @@ The product will use google cloud datastore system as the database that contains
 
 1.3 - Terms -
 
-"Shifts manager" - The person that make the schedule consider on the employees constrains.
-"Employees" - The crew that work on the shifts, those who have their constrains and let the shifts manager know every 2 weeks which shifts they prefer to work on and which not for the next 2 weeks.
+<u>"Shifts manager"</u> - The person that make the schedule consider on the employees constrains.
+
+<u>"Employees"</u> - The crew that work on the shifts, those who have their constrains and let the shifts manager know every 2 weeks which shifts they prefer to work on and which not for the next 2 weeks.
 
 1.4 - Review -  
 
