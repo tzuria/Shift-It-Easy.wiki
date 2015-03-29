@@ -31,5 +31,7 @@ The product will use google cloud datastore system as the database that contains
 
 The rest of this document will discuss the possible using cases that the product might face, the "users stories" that demonstrate them using the system and that way we'll be able to figure future problems and solve them in advance.
 The document also focus on the products requirements.       
-         
-              
+
+##2.Use Cases
+     
+ * [_**User Cases**_](https://github.com/tzuria/Shift-It-Easy/wiki/Use-Cases)             
