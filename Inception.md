@@ -17,7 +17,7 @@
 ## Properties list:
 * Saving all the information in a single database. 
 The employees will add their constrains to the database. The manager will be able to build the schedule according to the constrains with full help from the system that will "hide the constrains" and let the manager know about illegal actions according to the constrains. 
-* The product will be simple to use for the manger and the employees as one.
+* The product will be simple to use for the manager and the employees as one.
 
 
 |In|Out|
@@ -44,7 +44,7 @@ The employees will add their constrains to the database. The manager will be abl
 * Lack of standing in our team expectation.
 
 #How we'll prevent the risks:
-* Making the product easy to use and useful as possible, so the manger and the employees will find it as the best tool to make the schedule.
+* Making the product easy to use and useful as possible, so the manager and the employees will find it as the best tool to make the schedule.
 * Simple interface as possible.
 * Decide what are the deadline for every task of the project.
 
