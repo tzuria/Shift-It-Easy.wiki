@@ -20,7 +20,7 @@
 |Interested and interests|Employe - get the shifts that he/she required|                     
 |Description|Employee submits his shifts constraints| 
 |Trigger| Employees enter the system|
-|Prerequisite|Employee loged in to the System|
+|Prerequisite|Employee loged in to the system|
 |Conditions of Successful Finish| Eemployee receives a lot of the constraints that he submitted| 
 |Conditions of Failure Finish|Eemployee didn't receives the constraints that he submitted|
 |Significant Scenario Success|1.Employee log in with a username and password|
