@@ -35,3 +35,6 @@ The document also focus on the products requirements.
 ##2.Use Cases
      
  * [_**User Cases**_](https://github.com/tzuria/Shift-It-Easy/wiki/Use-Cases)             
+
+##3.User Stories
+
