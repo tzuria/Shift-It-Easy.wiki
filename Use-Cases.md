@@ -10,11 +10,35 @@
 
 ![Diagram](http://s6.postimg.org/eaqti5m01/UML1.png)
 
-
-
-
-
-
-
-
 2.3 - Main formal use cases -
+
+|Scenario Name| UC1. Submission of constraint|
+|---|---------|
+|Main player|            |
+|Goal|              | 
+|Scope and Level|     |
+|Interested and interests|            |
+|Description|              | 
+|Trigger|     |
+|Prerequisite|            |
+|Conditions of Successful Finish|              | 
+|Conditions of Failure Finish|     |
+|Significant Scenario Success|  |
+|Extensions (Errors)|  |
+|Alternative Scenarios|  |
+
+
+|Scenario Name| UC2. Create Shifts Schedule|
+|---|---------|
+|Main player|            |
+|Goal|              | 
+|Scope and Level|     |
+|Interested and interests|            |
+|Description|              | 
+|Trigger|     |
+|Prerequisite|            |
+|Conditions of Successful Finish|              | 
+|Conditions of Failure Finish|     |
+|Significant Scenario Success|  |
+|Extensions (Errors)|  |
+|Alternative Scenarios|  |
