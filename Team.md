@@ -7,6 +7,9 @@ Name of the team members:
 |Tzuria Levin Rinenberg | tzuria@gmail.com | [tzuria](https://github.com/tzuria) |
 |Netanel BenDayan | netanelbenda7@gmail.com | [netanelbn](https://github.com/netanelbn) |
 
+
+![Diagram](http://s6.postimg.org/mzmoxozhd/Team_work.gif)
+
 Client: Elisheva Levin, the head nurse of woman department in "Hadassa Har Hazofim" hospital.
 
 Team values: 
