@@ -44,8 +44,8 @@ The document also focus on the products requirements.
 | US1 | Create shift schedule with minimum interference | As a shift manager that wastes a lot of time on making shift schedules every two weeksת I want a simple tool that will help me to organize the schedule shifts base on employees constraints|
 | US2 | Manager can add or remove employees | As a manager I have the ability to give permissions to a new employee or remove employee that left the work|
 | US3 | See the previous schedules  | As a shift manager I want to see the previous week schedule so one employee will not work harder then an other|
-| US4 | Make simple user interface for login page | As aמ employee and as a shift manager I want a friendly user interface when I log in|
-| US5 | Submit my constraints | As aמ employee having commitments , family and everyday errands a want submit my constraints for next two weeks so I can plan things|
-| US6 | Having easy access to my schedule from devices with Internet connection | As aמ employee having "Shift it easy" work as a web application, it would make my schedule accessible from everywhere with an internet access without a problems|
-| US7 | Make website with minimalistic design | As aמ employee I don't want a lot buttons and icons when I use the web application|
-| US8 | See the Biweekly shifts schedule schedule on web application any time | As aמ employee I may forget when I have a shift at work and I want to be able to see it when I want|
+| US4 | Make simple user interface for login page | As an employee and as a shift manager I want a friendly user interface when I log in|
+| US5 | Submit my constraints | As an employee having commitments , family and everyday errands a want submit my constraints for next two weeks so I can plan things|
+| US6 | Having easy access to my schedule from devices with Internet connection | As an employee having "Shift it easy" work as a web application, it would make my schedule accessible from everywhere with an internet access without a problems|
+| US7 | Make website with minimalistic design | As an employee I don't want a lot buttons and icons when I use the web application|
+| US8 | See the Biweekly shifts schedule schedule on web application any time | As an employee I may forget when I have a shift at work and I want to be able to see it when I want|
