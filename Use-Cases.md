@@ -8,6 +8,9 @@
 
 2.2 - UML Diagram - 
 
+![Diagram](http://s6.postimg.org/eaqti5m01/UML1.png)
+
+
 
 
 
