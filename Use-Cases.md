@@ -36,7 +36,7 @@
 |Main player|"Shifts manager"|
 |Goal|Make schedule consider on the employees constrains| 
 |Scope and Level|Shifts schedule, main client|
-|Interested and interests|*Shifts manager - make schedule consider on the employees constrains| 
+|Interested and interests|Shifts manager - make schedule consider on the employees constrains| 
 |Description|Shifts manager organize shifts schedule considering employees constraints as possible| 
 |Trigger| Employees organize the shifts schedule|
 |Prerequisite|Employee loged in to the system|
