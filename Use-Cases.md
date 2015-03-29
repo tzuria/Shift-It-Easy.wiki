@@ -12,11 +12,11 @@
 
 2.3 - Main formal use cases -
 
-|Scenario Name| UC1. Submission of constraint|
+|Scenario Name| UC1. Constraint Submission |
 |---|---------|
-|Main player|            |
-|Goal|              | 
-|Scope and Level|     |
+|Main player|"Employees"-The crew that work on the shifts|
+|Goal|Get the shifts that he/she required| 
+|Scope and Level|Shifts schedule, Client|
 |Interested and interests|            |
 |Description|              | 
 |Trigger|     |
@@ -28,11 +28,11 @@
 |Alternative Scenarios|  |
 
 
-|Scenario Name| UC2. Create Shifts Schedule|
+|Scenario Name| UC2. Organize Shifts Schedule|
 |---|---------|
-|Main player|            |
-|Goal|              | 
-|Scope and Level|     |
+|Main player|"Shifts manager"|
+|Goal|Make schedule consider on the employees constrains| 
+|Scope and Level|Shifts schedule, Main client|
 |Interested and interests|            |
 |Description|              | 
 |Trigger|     |
