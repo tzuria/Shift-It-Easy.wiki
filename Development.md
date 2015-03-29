@@ -1,6 +1,6 @@
 ##Build:
 
-*Technology - C#, Python, CSS, Google data base.
+*Technology - Python, CSS, Google data base.
 
 *Workspace - visual studio.
 
