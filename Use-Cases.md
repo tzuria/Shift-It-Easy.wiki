@@ -2,9 +2,9 @@
 
 |Actors Name|Goals|
 |---|---------|
-|Employees| To Submit their shift scheduling constraints easily any time, and any place|
-|Shift Manager| To make effective Shift-Schedule, considering employees constraints as much as possible| 
-|Gynecology Department of Hadassa Har-Hazofim Hospital| To save time, money, facilitate the Employees and especially make sure that everything will work properly|
+|Employees|To Submit their shift scheduling constraints easily any time, and any place|
+|Shift Manager|To make effective Shift-Schedule, considering employees constraints as much as possible| 
+|Gynecology Department of Hadassa Har-Hazofim Hospital|To save time, money, facilitate the Employees and especially make sure that everything will work properly|
 
 2.2 - UML Diagram - 
 
@@ -17,15 +17,18 @@
 |Main player|"Employees"-The crew that work on the shifts|
 |Goal|Get the shifts that he/she required| 
 |Scope and Level|Shifts schedule, Client|
-|Interested and interests|            |
-|Description|              | 
-|Trigger|     |
-|Prerequisite|            |
-|Conditions of Successful Finish|              | 
-|Conditions of Failure Finish|     |
-|Significant Scenario Success|  |
-|Extensions (Errors)|  |
-|Alternative Scenarios|  |
+|Interested and interests|Employe - get the shifts that he/she required|                     
+|Description|Employee submits his shifts constraints| 
+|Trigger| Employees enter the System|
+|Prerequisite|Employee loged in to the System|
+|Conditions of Successful Finish| Eemployee receives a lot ofthe constraints that he submitted| 
+|Conditions of Failure Finish|Eemployee didn't receives the constraints that he submitted|
+|Significant Scenario Success|1.Employee log in with a username and password|
+||2.The employee reaches the Bi-weekly shift schedule|
+||3.Employee stroke his constraints|
+|Extensions (Errors)|The system is not painting the constraint in a right color |
+||The system recorded two constraints at the same time|
+|Alternative Scenarios||
 
 
 |Scenario Name| UC2. Organize Shifts Schedule|
@@ -33,12 +36,14 @@
 |Main player|"Shifts manager"|
 |Goal|Make schedule consider on the employees constrains| 
 |Scope and Level|Shifts schedule, Main client|
-|Interested and interests|            |
-|Description|              | 
-|Trigger|     |
-|Prerequisite|            |
-|Conditions of Successful Finish|              | 
-|Conditions of Failure Finish|     |
-|Significant Scenario Success|  |
-|Extensions (Errors)|  |
-|Alternative Scenarios|  |
+|Interested and interests|*Shifts manager - make schedule consider on the employees constrains| 
+|Description|Shifts manager organize shifts schedule considering employees constraints as possible| 
+|Trigger| Employees organize the shifts schedule|
+|Prerequisite|Employee loged in to the System|
+|Conditions of Successful Finish|Shifts manager succeed to take into account most of the employees constraints| 
+|Conditions of Failure Finish|Shifts manager fails to take into account most of the employees constraints|
+|Significant Scenario Success|1. Shifts manager log in with a username and password|
+||2. Shifts manager reaches the Bi-weekly shift schedule|
+||3. Shifts manager organize the Bi-weekly shift schedule considering employees constraints|
+|Extensions (Errors)||
+|Alternative Scenarios||
