@@ -14,20 +14,21 @@
 
 |Scenario Name| UC1. Constraint Submission |
 |---|---------|
-|Main player|"Employees"-The crew that work on the shifts|
-|Goal|Get the shifts that he/she required| 
+|Main player|"Employees"-The crew members who work on shifts|
+|Goal|Get the shifts that he/she prefers| 
 |Scope and Level|Shifts schedule, client|
-|Interested and interests|Employe - get the shifts that he/she required|                     
-|Description|Employee submits his shifts constraints| 
+|Interested and interests|Employe - get the shifts that he/she prefers|                     
+|Description|The employee choose for each shift if he "Want to work"\"Prefer not to"\"Can't" or leave the slot empty which means he/she doesn't care, can work but not necessarily want to| 
 |Trigger| Employees enter the system|
-|Prerequisite|Employee loged in to the system|
-|Conditions of Successful Finish| Eemployee receives a lot of the constraints that he submitted| 
-|Conditions of Failure Finish|Eemployee didn't receives the constraints that he submitted|
-|Significant Scenario Success|1.Employee log in with a username and password|
+|Prerequisite|Employee logged in to the system|
+|Conditions of Successful Finish| The employee receives a schedule that fit to the constrains he submitted| 
+|Conditions of Failure Finish|The employee receives a schedule that not consider his constrains what so ever|
+|Significant Scenario Success|1.Employee log in with his username and password|
 ||2.The employee reaches the Bi-weekly shift schedule|
-||3.Employee stroke his constraints|
-|Extensions (Errors)|The system is not painting the constraint in a right color |
+||3.Employee submit his constraints|
+|Extensions (Errors)|The system is not painting the constraint in a right color or not paint it at all |
 ||The system recorded two constraints at the same time|
+||The user doesn't get the schedule with the constrains he submitted earlier|
 |Alternative Scenarios||
 
 
@@ -36,8 +37,8 @@
 |Main player|"Shifts manager"|
 |Goal|Make schedule consider on the employees constrains| 
 |Scope and Level|Shifts schedule, main client|
-|Interested and interests|Shifts manager - make schedule consider on the employees constrains| 
-|Description|Shifts manager organize shifts schedule considering employees constraints as possible| 
+|Interested and interests|Shifts manager - make the schedule in a fast and simple way| 
+|Description|Shifts manager organize shifts schedule considering employees constraints as much as possible| 
 |Trigger| Employees organize the shifts schedule|
 |Prerequisite|Employee loged in to the system|
 |Conditions of Successful Finish|Shifts manager succeed to take into account most of the employees constraints| 
