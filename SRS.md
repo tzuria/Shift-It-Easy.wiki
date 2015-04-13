@@ -49,3 +49,16 @@ The document also focus on the products requirements.
 | US6 | Having easy access to my schedule from devices with Internet connection | As an employee having "Shift it easy" work as a web application, it would make my schedule accessible from everywhere where there is an internet access|
 | US7 | Make website with simple design | As an employee I want the application to be easy to figure and manage|
 | US8 | See the Biweekly shifts schedule on web application any time | As an employee I don't want to remember my shifts orally, I prefer to have an access to the schedule anytime if I wish to check|
+
+##4.Environmental requirements
+4.1 - Hardware requirements: 
+
+The software requires a computer and an Internet connection works.
+
+4.2 - Software requirements: 
+
+The software will use the google login service. When the employees will enter their usernames and  password, the data will be sent to the google login service and there will be verified.
+
+4.3 - User interface - Prototype: 
+
+
