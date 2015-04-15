@@ -62,4 +62,12 @@ The software will use the google login service. When the employees will enter th
 4.3 - User interface - Prototype: 
 
 
-![] (https://www.dropbox.com/lightbox/home/%D7%A4%D7%A8%D7%95%D7%99%D7%A7%D7%98%20%D7%94%D7%A0%D7%93%D7%A1%D7%AA%20%D7%AA%D7%95%D7%9B%D7%A0%D7%94/prototype)
+![] (http://s8.postimg.org/i8moh42md/image.jpg)
+
+![] (http://s8.postimg.org/rug8xets5/image.jpg)
+
+![] (http://s8.postimg.org/5xtpx1glh/image.jpg)
+
+![] (http://s8.postimg.org/t0k8w7i2t/image.jpg)
+
+![] (http://s8.postimg.org/570zr9e85/image.jpg)
