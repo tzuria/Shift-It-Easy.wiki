@@ -8,7 +8,7 @@
 
 2.2 - UML Diagram - 
 
-![Diagram](http://s6.postimg.org/eaqti5m01/UML1.png)
+![Diagram](http://s6.postimg.org/n8pgjck2p/UML1.png)
 
 2.3 - Main formal use cases -
 
