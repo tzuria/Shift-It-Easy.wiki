@@ -19,7 +19,7 @@
 |Scope and Level|Shifts schedule, client|
 |Interested and interests|Employe - get the shifts that he/she prefers|                     
 |Description|The employee choose for each shift if he "Want to work"\"Prefer not to"\"Can't" or leave the slot empty which means he/she doesn't care, can work but not necessarily want to| 
-|Trigger| The employee want the manager to consider his constrains whlie making the schdule |
+|Trigger| The employee want the manager to consider his constrains whlie making the schedule |
 |Prerequisite|Employee logged in to the system|
 |Conditions of Successful Finish| The employee receives a schedule that fit to the constrains he submitted| 
 |Conditions of Failure Finish|The employee receives a schedule that not consider his constrains what so ever|
@@ -39,7 +39,7 @@
 |Scope and Level|Shifts schedule, main client|
 |Interested and interests|Shifts manager - make the schedule in a fast and simple way| 
 |Description|Shifts manager organize shifts schedule considering employees constraints as much as possible| 
-|Trigger| The shift manager would like to make the schdule as fast as possible and make the employees as satisfied as possible|
+|Trigger| The shift manager would like to make the schedule as fast as possible and make the employees as satisfied as possible|
 |Prerequisite|Employee loged in to the system|
 |Conditions of Successful Finish|Shifts manager succeed to take into account most of the employees constraints| 
 |Conditions of Failure Finish|Shifts manager fails to take into account most of the employees constraints|
