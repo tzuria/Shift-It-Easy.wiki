@@ -37,8 +37,8 @@
 |Main player|"Shifts manager"|
 |Goal|Make schedule consider on the employees constrains| 
 |Scope and Level|Shifts schedule, main client|
-|Interested and interests|Shifts manager - make the schedule in a fast and simple way| 
-|Description|Shifts manager organize shifts schedule considering employees constraints as much as possible| 
+|Interested and interests|Shifts manager - make the schedule in a fast and simple way|
+|Description|Shifts manager on his home page can see the next 2 weeks schedule table, on each shift cell there will be the names of the crew members that assigned to the specific shift. Click on the shift cell will take the manager to the shift page, there will be a list of the employees and their names will be painted according to their constrains, according to that, the manager will assign the right employees in the way he decide| 
 |Trigger| The shift manager would like to make the schedule as fast as possible and make the employees as satisfied as possible|
 |Prerequisite|Employee loged in to the system|
 |Conditions of Successful Finish|Shifts manager succeed to take into account most of the employees constraints| 
