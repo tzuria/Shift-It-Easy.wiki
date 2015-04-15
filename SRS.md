@@ -75,7 +75,7 @@ Employee's constraints input page:
 
 Manager home page:
 
-![] (http://s8.postimg.org/t0k8w7i2t/image.jpg)
+![] (http://i62.tinypic.com/dfamaw.png)
 
 Crew assignment page:
 
