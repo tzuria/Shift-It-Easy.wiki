@@ -61,13 +61,22 @@ The software will use the google login service. When the employees will enter th
 
 4.3 - User interface - Prototype: 
 
+Login page:
 
 ![] (http://s8.postimg.org/i8moh42md/image.jpg)
 
+Employee's home page:
+
 ![] (http://s8.postimg.org/rug8xets5/image.jpg)
+
+Employee's constraints input page:
 
 ![] (http://s8.postimg.org/5xtpx1glh/image.jpg)
 
+Manager home page:
+
 ![] (http://s8.postimg.org/t0k8w7i2t/image.jpg)
+
+Crew assignment page:
 
 ![] (http://s8.postimg.org/570zr9e85/image.jpg)
