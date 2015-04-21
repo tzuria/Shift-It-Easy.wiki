@@ -4,6 +4,8 @@
 
 ##info:
 
+* The DAL and the Validation classes are static classes. They will be use as a libraries. 
+
 
 
 ##CRC Cards:
