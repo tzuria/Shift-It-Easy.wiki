@@ -17,11 +17,11 @@ Description of the system "players" and classes as cards that describe the respo
 Description of interaction between two parts of the system that demonstrate one of the system operations.
 
 ##Non Functional Requests
-(<b>Requirement:</b> Solution)
+(<b>Requirement:</b> Solution)</br>
 
-<b>Ease to use:</b> Simple interface that can be figured out quickly.</br>
-<b>Backup:</b> Save the previous and the current schedules, the constrains and the employees data.</br>
-<b>Flexibility:</b> Can be change in order to serve different places with different kinds of shifts management.</br>
-<b>Compatibility:</b> Can be used on all kind of browsers.</br>
-<b>Extensibility:</b> Can be improved depending on feedback.</br>
-<b>Privacy:</b> The employees constrains can be watched only by the manager.</br>
+* <b>Ease to use:</b> Simple interface that can be figured out quickly.</br>
+* <b>Backup:</b> Save the previous and the current schedules, the constrains and the employees data.</br>
+* <b>Flexibility:</b> Can be change in order to serve different places with different kinds of shifts management.*</br>
+* <b>Compatibility:</b> Can be used on all kind of browsers.</br>
+* <b>Extensibility:</b> Can be improved depending on feedback.</br>
+* <b>Privacy:</b> The employees constrains can be watched only by the manager.</br>
