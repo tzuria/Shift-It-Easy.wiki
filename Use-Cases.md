@@ -46,8 +46,9 @@
 |Prerequisite|Employee loged in to the system|
 |Conditions of Successful Finish|Shifts manager succeed to take into account most of the employees constraints| 
 |Conditions of Failure Finish|Shifts manager fails to take into account most of the employees constraints|
-|Significant Scenario Success|1. Shifts manager log in with a username and password|
-||2. Shifts manager reaches the Bi-weekly shift schedule|
-||3. Shifts manager organize the Bi-weekly shift schedule considering employees constraints|
+|Significant Scenario Success|1. Shifts manager log in with a username and password.|
+||2. Shifts manager reaches the Bi-weekly shift schedule of the current and next week.|
+||3. Shifts manager can add a new employee that W'as hired, or by pressing on a slot get to a new page where he can organize the day shifts considering employees constraints.|
+||4. .Shifts manager can save Bi-weekly shift schedule without sending, and he can send the schedule that the employees can see it. |
 |Extensions (Errors)||
 |Alternative Scenarios||
