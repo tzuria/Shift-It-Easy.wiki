@@ -7,6 +7,18 @@
 
 * On the class diagram we'll describe the classes and the connection between them. 
 
+The main goals of these design pages are:
+
+a. Preparation for the realization of our software.
+
+b. Help us to divide the tasks of the implementation among team members
+
+c. Checking correctness of software design
+
+##Capabilities:
+
+
+
 ##[Deployment Diagram](https://github.com/tzuria/Shift-It-Easy/wiki/Deployment-Diagram)
 Description of the hardware, devices and services that connect to the project system.
 
