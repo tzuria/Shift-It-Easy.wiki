@@ -24,8 +24,11 @@
 |Conditions of Successful Finish| The employee receives a schedule that fit to the constrains he submitted| 
 |Conditions of Failure Finish|The employee receives a schedule that not consider his constrains what so ever|
 |Significant Scenario Success|1.Employee log in with his username and password|
-||2.The employee reaches the Bi-weekly shift schedule|
-||3.Employee submit his constraints|
+||2.The employee reaches the Bi-weekly shift schedule of the current and next week|
+||3.by pressing "constraints input" he will enter to new page of  constraints  submition|
+||4..Employee can fill his constraints by his preferences|
+||5.from now on he can save his constraints without sending them yet to the shift-manager in a "save" button ,or finally send his constraintsto the shift-manager by "submit" button |
+||(know that if you "submit" ,you can't change your constraints anymore)|
 |Extensions (Errors)|The system is not painting the constraint in a right color or not paint it at all |
 ||The system recorded two constraints at the same time|
 ||The user doesn't get the schedule with the constrains he submitted earlier|
