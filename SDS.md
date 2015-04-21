@@ -11,7 +11,9 @@
 Description of the hardware, devices and services that connect to the project system.
 
 ##[Class diagram & CRC cards](https://github.com/tzuria/Shift-It-Easy/wiki/CRC-Cards)
-Description of the system "players" and classes as cards that describe the responsibilities and collaborates of each one of those.  
+Description of the system "players" and classes as cards that describe the responsibilities and collaborates of each one of those. 
 
 ##[Sequence Diagram](https://github.com/tzuria/Shift-It-Easy/wiki/Sequence-Diagram)
 Description of interaction between two parts of the system that demonstrate one of the system operations.
+
+##Non Functional Requests
