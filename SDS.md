@@ -10,7 +10,7 @@
 ##[Deployment Diagram](https://github.com/tzuria/Shift-It-Easy/wiki/Deployment-Diagram)
 Description of the hardware, devices and services that connect to the project system.
 
-##[Class diagram & CRC cards](https://github.com/tzuria/Shift-It-Easy/wiki/CRC-Cards)
+##[Class diagram & CRC cards](https://github.com/tzuria/Shift-It-Easy/wiki/Class-diagram-&-CRC-Cards)
 Description of the system "players" and classes as cards that describe the responsibilities and collaborates of each one of those. 
 
 ##[Sequence Diagram](https://github.com/tzuria/Shift-It-Easy/wiki/Sequence-Diagram)
