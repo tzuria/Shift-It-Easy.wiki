@@ -11,13 +11,20 @@ The main goals of these design pages are:
 
 a. Preparation for the realization of our software.
 
-b. Help us to divide the tasks of the implementation among team members
+b. Help us to divide the tasks of the implementation among team members.
 
-c. Checking correctness of software design
+c. Checking correctness of software design.
 
 ##Capabilities:
 
-
+| Capability | Risk Level if not implemented | Capability description|
+|------------------|------|-------------------------------------------------------------|
+|log in|critical|The employee had to log in to the system in order to watch the current schedule and to add new constrains for the next schedule. The manager had to log in in order to prepare the new scedule.|
+|Add new constrain|critical|The employee that can't work any time need to apply his constrains to the manager.|
+|Watch the current schedule|critical|The Employee and the manager need to have the ability to watch his schedule in order to remember when he need to come to work.|
+|Add new employee|critical|The manager need to have the ability to add new employee to the system so the new employee could apply his constrains.|
+|Preparing the schedule easily|critical|The manager need to prepare the next schedule considering the employee's constrains as easily as possible. This is the main goal of "Shift- It - Easy".|
+|Delete Employee|critical|The manager need to delete imployee that left the work in order to eliminate the possibility to schedule him.|
 
 ##[Deployment Diagram](https://github.com/tzuria/Shift-It-Easy/wiki/Deployment-Diagram)
 Description of the hardware, devices and services that connect to the project system.
