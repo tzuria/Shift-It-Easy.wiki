@@ -25,3 +25,10 @@ Description of interaction between two parts of the system that demonstrate one 
 * <b>Compatibility:</b> Can be used on all kind of browsers.</br>
 * <b>Extensibility:</b> Can be improved depending on feedback.</br>
 * <b>Privacy:</b> The employees constrains can be watched only by the manager.</br>
+
+##Risks Management:
+|Risk|Level of effect|Probability|Avoidance|Alternative option|
+|-----|----------------|-----------|------------|--------------------|
+|The customer doesn't figure how to use the system|High risk|Possible|Simple interface and instruction manuals|-|
+|Lack of cooperation from the employees|High risk|High|The product is new, so in order to make it desirable, the interface we'll be simple, convenient and inviting|-| 
+|Unstable web service|Low|Possible|  
