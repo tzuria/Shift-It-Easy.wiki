@@ -1,0 +1,9 @@
+##What in the page:
+* according to the [use cases](https://github.com/tzuria/Shift-It-Easy/wiki/Use-Cases) and the user stories we described on the [SRS](https://github.com/tzuria/Shift-It-Easy/wiki/SRS) page before, we'll build a guideline scheme for our project.
+
+* On this page we'll describe the structure of the project, the classes and the "basic" pages of the system itself (Employee page, Manager page, Schedule build).
+
+* On the class diagram we'll describe the classes and the connection between them. 
+
+##Deployment Diagram
+Description of the hardware, devices and services that connect to the project system.     
