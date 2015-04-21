@@ -23,12 +23,11 @@
 |Prerequisite|Employee logged in to the system|
 |Conditions of Successful Finish| The employee receives a schedule that fit to the constrains he submitted| 
 |Conditions of Failure Finish|The employee receives a schedule that not consider his constrains what so ever|
-|Significant Scenario Success|1.Employee log in with his username and password|
-||2.The employee reaches the Bi-weekly shift schedule of the current and next week|
-||3.by pressing "constraints input" he will enter to new page of  constraints  submition|
-||4..Employee can fill his constraints by his preferences|
-||5.from now on he can save his constraints without sending them yet to the shift-manager in a "save" button ,or finally send his constraintsto the shift-manager by "submit" button |
-||(know that if you "submit" ,you can't change your constraints anymore)|
+|Significant Scenario Success|1. Employee log in with his username and password.|
+||2. The employee reaches the Bi-weekly shift schedule of the current and next week.|
+||3. By pressing "constraints input" he will enter to new page of constraints submition, where he also can see the deadline of submission.|
+||4. Employee can fill his constraints by his preferences, he will have the option of choosing from several modes: want, prefer not, can not, or leave blank preference.|
+||5. From now on the employee can save his constraints without sending them yet to the shift-manager in a "save" button ,or finally send his constraints to the shift-manager by "submit" button (knowing that pressesing "submit" will not allow him change his constraints anymore).|
 |Extensions (Errors)|The system is not painting the constraint in a right color or not paint it at all |
 ||The system recorded two constraints at the same time|
 ||The user doesn't get the schedule with the constrains he submitted earlier|
@@ -48,7 +47,7 @@
 |Conditions of Failure Finish|Shifts manager fails to take into account most of the employees constraints|
 |Significant Scenario Success|1. Shifts manager log in with a username and password.|
 ||2. Shifts manager reaches the Bi-weekly shift schedule of the current and next week.|
-||3. Shifts manager can add a new employee that W'as hired, or by pressing on a slot get to a new page where he can organize the day shifts considering employees constraints.|
-||4. .Shifts manager can save Bi-weekly shift schedule without sending, and he can send the schedule that the employees can see it. |
+||3. Shifts manager can add a new employee that was hired, or by pressing on a slot, he will get to a new page where he can organize the day shifts considering employees constraints.|
+||4. Shifts manager can save Bi-weekly shift schedule without sending it to the employees and he can send the organized schedule for the next 2 weeks after the deadline of employees submition is over, that the Employees will see it. |
 |Extensions (Errors)||
 |Alternative Scenarios||
