@@ -28,6 +28,9 @@ Description of the system "players" and classes as cards that describe the respo
 ##[Sequence Diagram](https://github.com/tzuria/Shift-It-Easy/wiki/Sequence-Diagram)
 Description of interaction between two parts of the system that demonstrate one of the system operations.
 
+##[Persistence]
+Description of the system database.
+
 ##Non Functional Requests
 (<b>Requirement:</b> Solution)</br>
 
