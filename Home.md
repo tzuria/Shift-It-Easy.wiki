@@ -34,3 +34,7 @@ The project is part of [JCE's software engineering course](https://github.com/jc
 
 [User Manual](https://github.com/tzuria/Shift-It-Easy/wiki/User-Manual)
 
+[Software Requirements Specification](https://github.com/tzuria/Shift-It-Easy/wiki/SRS)
+
+[Software Design Specifications](https://github.com/tzuria/Shift-It-Easy/wiki/SDS)
+
