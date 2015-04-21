@@ -3,17 +3,17 @@
 ##1.Introduction
 1.1 - Goal -
 
- *The product: "Shift It Easy" - The product that will organize the shift management.
+ * The product: "Shift It Easy" - The product that will organize the shift management.
 
- *The development environment - The product will serve the gynecology department at Hadassa Har-Hazofim Hospital.
+ * The development environment - The product will serve the gynecology department at Hadassa Har-Hazofim Hospital.
 
- *The product will improve the unorganized shift management process.
+ * The product will improve the unorganized shift management process.
 
- *The product won't organize the schedule itself, but will help the shifts manager place the fit employees on the fit shift as he wish consider on the employee's constrains.
+ * The product won't organize the schedule itself, but will help the shifts manager place the fit employees on the fit shift as he wish consider on the employee's constrains.
 
- *The main advantages of "Shift It Easy" are: simple interface, availability, saves time.
+ * The main advantages of "Shift It Easy" are: simple interface, availability, saves time.
 
- *Our client: The head nurse of Hadassa Har-Hazofim gynecology department as the shifts manager and 
+ * Our client: The head nurse of Hadassa Har-Hazofim gynecology department as the shifts manager and 
 the department nurses as the employees.
 
 1.2 - Scope - 
