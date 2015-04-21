@@ -1,4 +1,4 @@
-###Software Design Specifications
+###Shift It Easy - Software Design Specifications
 
 ##What in the page:
 * according to the [use cases](https://github.com/tzuria/Shift-It-Easy/wiki/Use-Cases) and the user stories we described on the [SRS](https://github.com/tzuria/Shift-It-Easy/wiki/SRS) page before, we'll build a guideline scheme for our project.
