@@ -43,10 +43,10 @@ Description of the system database.
 
 * <b>Ease to use:</b> Simple interface that can be figured out quickly.</br>
 * <b>Backup:</b> Save the previous and the current schedules, the constrains and the employees data.</br>
-* <b>Flexibility:</b> Can be change in order to serve different places with different kinds of shifts management.*</br>
-* <b>Compatibility:</b> Can be used on all kind of browsers.</br>
+* <b>Flexibility:</b> The product can be change in order to serve different places with different kinds of shifts management.</br>
+* <b>Compatibility:</b> Can be used on all kinds of browsers.</br>
 * <b>Extensibility:</b> Can be improved depending on feedback.</br>
-* <b>Privacy:</b> The employees constrains can be watched only by the manager.</br>
+* <b>Privacy:</b> The employees constrains can be watched only by the manager and each employee can report only his own constrains.</br>
 
 ##Risks Management:
 |Risk|Level of effect|Probability|Avoidance|Alternative option|
