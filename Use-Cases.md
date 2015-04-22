@@ -4,7 +4,9 @@
 |---|---------|
 |Employees|To Submit their shift scheduling constraints easily any time, and any place|
 |Shift Manager|To make effective Shift-Schedule, considering employees constraints as much as possible| 
-|Gynecology department of Hadassa Har-Hazofim hospital|To save time, money, facilitate the employees and especially make sure that everything will work properly|
+|The Organization that work with shifts management|To save time, money, facilitate the employees and especially make sure that everything will work properly|
+
+*The organization that work with us currently is Gynecology department of Hadassa Har-Hazofim hospital. 
 
 2.2 - UML Diagram - 
 
