@@ -1,4 +1,4 @@
-#How To
+#How To Use
 
 ###How to use as a employee
 
@@ -27,3 +27,6 @@
 * You can add a new employee that was hired, or by pressing on a certain slot, you will get to a new page where you can organize the shifts of the day you choose  considering employees constraints.
 
 * You can save Bi-weekly shift schedule without sending it to the employees by pressing "save" button and you can send the organized schedule for the next 2 weeks after the deadline of employees submition is over by pressesing "submit" button, that the Employees will see it.
+
+
+##for any reason you can contact us in :shifteazy@gmail.com
