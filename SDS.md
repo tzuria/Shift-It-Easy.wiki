@@ -56,3 +56,5 @@ Description of the system database.
 |Unstable web service|Low risk|Possible|Software testing and exceptions handling|-|
 |Lack of time for complete|High risk|High|Split the work between the members|In case of lack of time, decide together what things are more important to finish and take care about those things first|-|
 |Complicated database design|High risk|Low|discussing and build the database design together in order to find possible issues before we get lost|Using similar databases of similar projects as example and design a better database|  
+
+##![User Manual](https://github.com/tzuria/Shift-It-Easy/wiki/User-Manual)
