@@ -33,13 +33,18 @@ Although we'll do the best work possible to provide problems on the system, beca
 So for any reason, if there is any problem with the system, something doesn't work or the worst thing, if the system crush, please let us know.
 
 The reporting should be sent to our email address: shiftiteasy@gmail.com on the next form:
+
 Subject: Bug report
+
 On the message body please report your full name, your work location and what happened exactly.  
 
 ##Notes and comments:
-Your opinion is important to us!!
+<b>Your opinion is important to us!!</b>
+
 If you have any idea that you think should be on the system and make it better we'll be glad to know that.
 
 let us know by sending mail to shiftiteasy@gmail.com on the next form:
+
 Subject: Improve comment
+
 On the message body please report your full name, your work location and your idea.
