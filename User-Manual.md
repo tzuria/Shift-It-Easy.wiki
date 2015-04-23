@@ -1,6 +1,6 @@
 #How To Use
 
-###How to use as a employee
+###How to use as an employee
 
 * In order to enter the site the you will receive an user name and a primary password from the shift manager.
 
