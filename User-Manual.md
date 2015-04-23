@@ -28,4 +28,4 @@
 
 * You can save Bi-weekly shift schedule without post it to the employees by pressing the "save" button. When you finish you can post the organized schedule for the next 2 weeks by pressing the "submit" button.
 
-#for any reason you can contact us in :shifteazy@gmail.com
+###for any reason you can contact us in :shifteazy@gmail.com
