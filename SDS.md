@@ -41,7 +41,7 @@ Description of the system database.
 ##Non Functional Requests
 (<b>Requirement:</b> Solution)</br>
 
-* <b>Ease to use:</b> Simple interface that can be figured out quickly.</br>
+* <b>Easy to use:</b> Simple interface that can be figured out quickly.</br>
 * <b>Backup:</b> Save the previous and the current schedules, the constrains and the employees data.</br>
 * <b>Flexibility:</b> The product can be change in order to serve different places with different kinds of shifts management.</br>
 * <b>Compatibility:</b> Can be used on all kinds of browsers.</br>
