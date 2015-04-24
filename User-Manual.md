@@ -10,7 +10,7 @@
 
 * By pressing "constraints input" you will enter to a new page of constraints submission, where you also can see the deadline of the submission.
 
-* You have to fill your constraints by clicking on the shift slot on the schedule table, each click will change the background color of the slot , for several modes: green - means "want" to work on this shift , yellow- means "prefer not" to work on this shift , red - means "can not" work on this shift , blank slot means no preference shift. For every slot you can explain the reason for your choose in the "notes" textbox.
+* You must fill your constraints by clicking on the shift slot on the schedule table, each click will change the background slot color , for several modes: green - means "want" to work on this shift , yellow- means "prefer not" to work on this shift , red - means "can not" work on this shift , blank slot means no preference shift. For every slot you can explain the reason for your choose in the "notes" textbox.
 
 * Now you can save your constraints without sending them yet to the shift-manager by clicking the "save" button , and before the deadline you must submit them by pressing the "submit" button (knowing that pressing "submit" will not allow you change your constraints anymore).
 
