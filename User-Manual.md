@@ -32,10 +32,8 @@
 Although we'll do the best work possible to provide problems on the system, because it's new system we assume that there might be few bugs from time to time, especially after updating and improving of the product.
 So for any reason, if there is any problem with the system, something doesn't work or the worst thing, if the system crashed, please let us know.
 
-The reporting should be sent to our email address: shiftiteasy@gmail.com on the next form:
-
-Subject: Bug report
-
+The reporting should be sent to our email address: shiftiteasy@gmail.com on the next form:<br>
+<b><u>Subject:</u></b> Bug report<br>
 On the message body please report your full name, your work location and what happened exactly.  
 
 ##Notes and comments:
@@ -43,8 +41,25 @@ On the message body please report your full name, your work location and what ha
 
 If you have any idea that you think should be on the system and make it better we'll be glad to know that.
 
-let us know by sending mail to shiftiteasy@gmail.com on the next form:
-
-Subject: Improve comment
-
+let us know by sending mail to shiftiteasy@gmail.com on the next form:<br>
+<b><u>Subject:</u></b> Improve comment<br>
 On the message body please report your full name, your work location and your idea.
+
+##FAQ
+<b>Q.</b> Where and when can I access to the system?<br>
+<b>A.</b> Shift-It-Easy is a web application which open for you anytime anywhere, all you need is to be in a place which has internet service and to use a device that has a browser.<br>
+
+<b>Q.</b> There is any self reregistration to the system?<br>
+<b>A.</b> No, as a manager we'll create your account with temporary password which you'll change on your first login. as an employee, the manager will create your account with temporary password which you'll change on your first login as well.<br>
+
+<b>Q.</b> If as an Employee I submitted my constrains already but now I want to change them?<br>
+<b>A.</b> Well, there is no way to change them through the system unless the manger will open the changing option for you, for that you'll have to contact him directly.<br>
+(To provide such thing there is "save" button next to the "submit" one, which save the constrains temporary and we suggest to use it unless you sure about the constrains you submit)<br> 
+
+<b>Q.</b> If as the manager, while making the schedule I find out that all of my employees reported that they can't work on the same day?<br>
+<b>A,</b> In such case the system on first step won't let you assign any of those employees easily, but as a manager you have the authority to pass the system. Every time you'll try to assign an employee that reported on constrain on the same day, the system will let you know about that but also ask you if want to assign him anyway, eventually the decision is yours.<br>
+
+If there is any other questions please contact us on shiftiteasy@gmail.com on the next form:<br>
+<b><u>Subject:</u></b> Question<br>
+On the message body please report your full name, your work location and your question.
+ 
