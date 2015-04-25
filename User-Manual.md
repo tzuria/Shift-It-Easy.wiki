@@ -59,7 +59,8 @@ On the message body please report your full name, your work location and your id
 <b>Q.</b> If as the manager, while making the schedule I find out that all of my employees reported that they can't work on the same day?<br>
 <b>A,</b> In such case the system on first step won't let you assign any of those employees easily, but as a manager you have the authority to pass the system. Every time you'll try to assign an employee that reported on constrain on the same day, the system will let you know about that but also ask you if want to assign him anyway, eventually the decision is yours.<br>
 
-If there is any other questions please contact us on shiftiteasy@gmail.com on the next form:<br>
+
+For more questions, please contact us on shiftiteasy@gmail.com on the next form:<br>
 <b><u>Subject:</u></b> Question<br>
 On the message body please report your full name, your work location and your question.
  
