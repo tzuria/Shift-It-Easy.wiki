@@ -28,13 +28,7 @@
 
 * You can save Bi-weekly shift schedule without post it to the employees by pressing the "save" button. When you finish you can post the organized schedule for the next 2 weeks by pressing the "submit" button.
 
-##BUGS Report:
-Although we'll do the best work possible to provide problems on the system, because it's new system we assume that there might be few bugs from time to time, especially after updating and improving of the product.
-So for any reason, if there is any problem with the system, something doesn't work or the worst thing, if the system crashed, please let us know.
-
-The reporting should be sent to our email address: shiftiteasy@gmail.com on the next form:<br>
-<b><u>Subject:</u></b> Bug report<br>
-On the message body please report your full name, your work location and what happened exactly.  
+##[BUGS Report](https://github.com/tzuria/Shift-It-Easy/wiki/Bugs-report)
 
 ##Notes and comments:
 <b>Your opinion is important to us!!</b>
