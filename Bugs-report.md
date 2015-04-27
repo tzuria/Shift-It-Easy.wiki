@@ -6,6 +6,7 @@ The reporting should be sent to our email address: shiftiteasy@gmail.com on the 
 On the message body please report your full name, your work location and what happened exactly.  
 
 Bugs Which known to us:
+
 |Description|Solution|
 |-----------|--------|
 |||
