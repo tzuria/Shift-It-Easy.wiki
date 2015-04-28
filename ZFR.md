@@ -1,1 +1,1 @@
-##Mission Goal 
+##[Issues](https://github.com/tzuria/Shift-It-Easy/issues)
