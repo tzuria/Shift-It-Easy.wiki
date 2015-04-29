@@ -1,5 +1,5 @@
 ##Class Diagram:
-![](http://s7.postimg.org/9bwlmsz57/UML.jpg)
+![](http://i60.tinypic.com/9vkvlw.jpg)
 
 
 ##info:
