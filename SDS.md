@@ -21,8 +21,8 @@ c. Checking correctness of software design.
 |------------------|------|-------------------------------------------------------------|
 |log in|critical|The employee has to log in to the system in order to watch the current schedule and to add new constrains for the next schedule. The manager has to log in to the system in order to prepare the new schedule.|
 |Add new constrain|critical|The employee that can't work all the time must report his constrains to the manager.|
-|Watch the current schedule|critical|The employee and the manager need the ability to watch his schedule in order to remember when he need to come to work.|
-|Add new employee|critical|The manager need the ability to add new employee to the system so the new employee could report his constrains.|
+|Watch the current schedule|medium|The employee and the manager need the ability to watch his schedule in order to remember when he need to come to work.|
+|Add new employee|medium|The manager need the ability to add new employee to the system so the new employee could report his constrains.|
 |Preparing the schedule easily|critical|The manager need to prepare the next schedule considering on the employee's constrains as easily as possible. That's the main goal of "Shift-It-Easy".|
 |Delete Employee|critical|The manager need to delete employee that left the work place in order to eliminate the possibility to schedule him and in order to eliminate his ability to use the system.|
 
