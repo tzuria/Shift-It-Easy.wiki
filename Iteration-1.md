@@ -37,6 +37,6 @@
 [Missions tracking on huboard](https://huboard.com/tzuria/Shift-It-Easy)
 
 ##Relevant Diagrams:
- 1. [Use Cases](https://github.com/tzuria/Shift-It-Easy/wiki/Use-Cases)
+1.[Use Cases](https://github.com/tzuria/Shift-It-Easy/wiki/Use-Cases)
 
 2.[Deployment Diagram](https://github.com/tzuria/Shift-It-Easy/wiki/Deployment-Diagram)
