@@ -2,7 +2,7 @@ Welcome to the Shift-It-Easy wiki!
 
 ##Distibution:
 
-[Click here](http://www.shift-it-easy-2015.appspot.com)
+[![](http://s18.postimg.org/qhdk2sspl/Site_Button.png)](http://www.shift-it-easy-2015.appspot.com)
 
 ![](http://s13.postimg.org/9x36ucz2f/shift_it_easy2b.jpg)
 
