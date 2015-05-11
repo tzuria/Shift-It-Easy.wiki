@@ -41,4 +41,4 @@
 
 2. [Deployment Diagram](https://github.com/tzuria/Shift-It-Easy/wiki/Deployment-Diagram)
 
-
+3. [Sequence Diagram](https://github.com/tzuria/Shift-It-Easy/wiki/Sequence-Diagram)
