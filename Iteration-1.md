@@ -17,17 +17,17 @@
 
 2. Zoya Shaulov:
                
-                - Create the main page of the employee.
+               - Create the main page of the employee.
 
 3.Netanel Ben Dayan: 
                
-                 - Create the constrains input page.
+                - Create the constrains input page.
 
 4.Tzuria Levin Rinenberg: 
                          
-                  - Create the Add\Remove employee page.
+                 - Create the Add\Remove employee page.
                          
-                  - create the crew assignment page. 
+                 - Create the crew assignment page. 
 
 
 ##Task status:
