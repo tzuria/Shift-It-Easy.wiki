@@ -2,8 +2,8 @@
 
 |Goal|Details|
 |----|---------|
-|Create all the app pages|Creating all the app pages will let as present the idea of the application to the client and get a fidback|
-|Development of transitions between pages|This development will let as understand the basic work with GAE|
+|Create all the app pages|Creating all the app pages that will let us present the idea of the application to the client and get feedback|
+|Development of transitions between app pages|This development will let us understand the basic work with GAE|
 
 ##Team members for this iteration:
 
@@ -11,7 +11,7 @@
                
                - Development of transitions between pages.
                
-               - Create the login page.
+               - Create the previous schedule page.
                
                - Create the main page of the manager.
 
@@ -19,16 +19,19 @@
                
                - Create the main page of the employee.
 
+               - Create the login page.
+
 3.Netanel Ben Dayan: 
                
                 - Create the constrains input page.
+
+                - Design components. 
 
 4.Tzuria Levin Rinenberg: 
                          
                  - Create the Add\Remove employee page.
                          
                  - Create the crew assignment page. 
-
 
 ##Task status:
 
