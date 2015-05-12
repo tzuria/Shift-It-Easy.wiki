@@ -45,3 +45,6 @@
 2. [Deployment Diagram](https://github.com/tzuria/Shift-It-Easy/wiki/Deployment-Diagram)
 
 3. [Sequence Diagram](https://github.com/tzuria/Shift-It-Easy/wiki/Sequence-Diagram)
+
+##Client feedback:
+The client pleased with the design and the UI.<br>
