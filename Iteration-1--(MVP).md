@@ -15,7 +15,7 @@
                
                - Create the main page of the manager.
 
-2.Zoya Shaulov:
+2.Zoya Shaulove:
                
                - Create the main page of the employee.
 
