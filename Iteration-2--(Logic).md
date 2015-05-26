@@ -8,30 +8,19 @@
 |Constrains submit|How to add constraint will implement the system works created fortnight|
 ##Team members for this iteration:
 
-1.Dudi Ventura:
-               
-               - 
-               
-            
+####Implementation Step:
+| #        |           Title                       | Estimate Time (hours)|
+|----------|---------------------------------------|------------------|
+|    1     |Learn how to use Google DataStore| by the time implement| 
+|    2     |Log in the system | 15 hours|
+|    3     |Add and Remove employee| 5 hours| 
+|    4     |Constrains submit|7 hours|
 
-2.Zoya Shaulove:
-               
-               - 
-
-               - 
-
-3.Netanel Ben Dayan: 
-               
-                -
-
-                - 
-
-4.Tzuria Levin Rinenberg: 
-                         
-                 - 
-                         
-                 - 
-
+###Iteration Result:
+Now it's possible to login into our website , we finished creating our DB along with all the needed functionality.
+We implement the part of the login,and the part of removing and adding employee
+and also We implement the constraint implement system works created fortnight
+We finished all our goals for this iteration .
 ##Task status:
 
 [Task Table](https://github.com/tzuria/Shift-It-Easy/issues)
@@ -44,6 +33,8 @@
 2. [Deployment Diagram](https://github.com/tzuria/Shift-It-Easy/wiki/Deployment-Diagram)
 
 3. [Sequence Diagram](https://github.com/tzuria/Shift-It-Easy/wiki/Sequence-Diagram)
+
+4. [Peresistence](https://github.com/tzuria/Shift-It-Easy/wiki/Persistence)
 
 ##Client feedback:
 The client pleased with the design and the UI.<br>
