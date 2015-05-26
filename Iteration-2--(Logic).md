@@ -11,7 +11,7 @@
 ####Implementation Step:
 | #        |           Title                       | Estimate Time (hours)|
 |----------|---------------------------------------|------------------|
-|    1     |Learn how to use Google DataStore| by the time implement| 
+|    1     |Learn how to use Google DataStore| by the implement time| 
 |    2     |Log in the system | 15 hours|
 |    3     |Add and Remove employee| 5 hours| 
 |    4     |Constrains submit|7 hours|
