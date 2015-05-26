@@ -2,36 +2,37 @@
 
 |Goal|Details|
 |----|---------|
-|Create all the app pages|Creating all the app pages that will let us present the idea of the application to the client and get feedback|
-|Development of transitions between app pages|This development will let us understand the basic work with GAE|
-
+|Learn how to use Google DataStore|We will learn how to insert ,retrieve ,deleted and save information in the DataStore and Learn about the structure of the DataStore.|
+|Log in the system |We will learn how to connect to our system as an employee or as a shift manager.|
+|Add and Remove employee|We will implement removing and adding an employee from the DataStore|
+|Constrains submit-How to add constraint will implement the system works created fortnight|
 ##Team members for this iteration:
 
 1.Dudi Ventura:
                
-               - Development of transitions between pages.
+               - 
                
-               - Create the previous schedule page.
+               - 
                
-               - Create the main page of the manager.
+               - 
 
 2.Zoya Shaulove:
                
-               - Create the main page of the employee.
+               - 
 
-               - Create the login page.
+               - 
 
 3.Netanel Ben Dayan: 
                
-                - Create the constrains input page.
+                -
 
-                - Design components. 
+                - 
 
 4.Tzuria Levin Rinenberg: 
                          
-                 - Create the Add\Remove employee page.
+                 - 
                          
-                 - Create the crew assignment page. 
+                 - 
 
 ##Task status:
 
