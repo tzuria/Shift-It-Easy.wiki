@@ -12,9 +12,7 @@
                
                - 
                
-               - 
-               
-               - 
+            
 
 2.Zoya Shaulove:
                
