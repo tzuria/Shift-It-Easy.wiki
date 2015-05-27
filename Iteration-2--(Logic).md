@@ -5,7 +5,6 @@
 |Learn how to use Google DataStore|We will learn how to insert ,retrieve ,deleted and save information in the DataStore and Learn about the structure of the DataStore.|
 |Log in the system |We will learn how to connect to our system as an employee or as a shift manager.|
 |Add and Remove employee|We will implement removing and adding an employee from the DataStore|
-|Constrains submit|How to add constraint will implement the system works created fortnight|
 ##Team members for this iteration:
 
 ####Implementation Step:
@@ -14,7 +13,6 @@
 |    1     |Learn how to use Google DataStore| by the implement time| 
 |    2     |Log in the system | 15 hours|
 |    3     |Add and Remove employee| 5 hours +| 
-|    4     |Constrains submit|7 hours +|
 
 ###Iteration Result:
 Now it's possible to login into our website , we finished creating our DB along with all the needed functionality.
