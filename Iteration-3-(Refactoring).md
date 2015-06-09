@@ -13,7 +13,7 @@
 
               - Load previous assignments from the database: Dudi 
 
-              - Take care of system scheduling conditions, given by the client: both 
+              - Take care of scheduling conditions, given by the client: both 
 
 <b>2. <u> Employee Side</u>:</b> Zoya Shaulove & Netanel Ben Dayan
 
