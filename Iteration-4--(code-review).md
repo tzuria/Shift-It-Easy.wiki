@@ -23,8 +23,8 @@ In this round we will complete those following tasks:
 ## Splitting Work between team members:
 <b>1. <u> Manager Side</u>:</b> Tzuria Leving Rinenberg & Dudi Ventura
 
-- We created deadline select constraints by the employee after this date the employee is no 
- longer able to submit or present constraints for tow current weeks : both
+    -We created deadline select constraints by the employee after this date the employee is no 
+     longer able to submit or present constraints for tow current weeks : both
 
     - implementing icon waiting while the client waits for loading system: both 
 
