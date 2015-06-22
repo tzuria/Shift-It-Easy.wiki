@@ -18,7 +18,7 @@ In this round we will complete those following tasks:
 
 ####Tasks Status
 - [Issues](https://github.com/tzuria/Shift-It-Easy/issues?q=is%3Aopen+is%3Aissue)
-- [Huboard](https://github.com/tzuria/Shift-It-Easy/milestones)
+- [Huboard](https://huboard.com/tzuria/Shift-It-Easy)
 
 ## Splitting Work between team members:
 <b>1. <u> Manager Side</u>:</b> Tzuria Leving Rinenberg & Dudi Ventura
