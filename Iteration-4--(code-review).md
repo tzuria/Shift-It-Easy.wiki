@@ -16,9 +16,6 @@ In this round we will complete those following tasks:
 - Netanel BenDayan
 - Dudi Ventura
 
-####Tasks Status
-- [Issues](https://github.com/tzuria/Shift-It-Easy/issues?q=is%3Aopen+is%3Aissue)
-- [Huboard](https://huboard.com/tzuria/Shift-It-Easy)
 
 ## Splitting Work between team members:
 <b>1. <u> Manager Side</u>:</b> Tzuria Leving Rinenberg & Dudi Ventura
@@ -38,3 +35,15 @@ In this round we will complete those following tasks:
      long as the open: all the team               
 
     -implementing Red coloring of each worker works two weeks current shifts-both
+
+####Tasks Status
+- [Issues](https://github.com/tzuria/Shift-It-Easy/issues?q=is%3Aopen+is%3Aissue)
+- [Huboard](https://huboard.com/tzuria/Shift-It-Easy)
+
+
+##Relevant Diagrams:
+1. [Use Cases](https://github.com/tzuria/Shift-It-Easy/wiki/Use-Cases)
+
+2. [Deployment Diagram](https://github.com/tzuria/Shift-It-Easy/wiki/Deployment-Diagram)
+
+3. [Sequence Diagram](https://github.com/tzuria/Shift-It-Easy/wiki/Sequence-Diagram)
